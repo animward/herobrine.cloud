@@ -1,0 +1,22 @@
+/* Site override: herobrine.cloud */
+:root {
+--color-primary: #a855f7;
+--color-primary-dim: #9333ea;
+--color-primary-bright: #c084fc;
+--color-bg: #0a0a12;
+--color-surface: #12101f;
+--color-surface-elevated: #1e1a2e;
+--color-text: #e2e8f0;
+--color-text-muted: #94a3b8;
+--color-border: rgba(168, 85, 247, 0.12);
+--color-border-strong: rgba(168, 85, 247, 0.3);
+--color-glow: rgba(168, 85, 247, 0.4);
+--font-heading: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+--font-body: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+.header-brand h1 { font-family: 'JetBrains Mono', monospace; letter-spacing: 0.15em; }
+.service-card { font-family: 'JetBrains Mono', monospace; }
+.service-card h3 { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.1em; }
+.hero-title { text-shadow: 0 0 30px rgba(168,85,247,0.4); }
+
